@@ -3,7 +3,7 @@
 > **Hamburguesas y papas · Est. 2020** 🍟
 ## 🍟 Descripción del proyecto
 
-**El Garaje** es un negocio dedicado a la venta de hamburguesas y papas, que busca ofrecer a sus clientes una experiencia sencilla y atractiva para conocer sus productos y realizar pedidos.
+**El Garaje** es un negocio dedicado a la venta de hamburguesas y papas, que busca ofrecer a sus clientes una experiencia sencilla y atractiva para conocer sus productos y realizar pedidos a traves de diferentes platos.
 
 Este proyecto consiste en el desarrollo de un sitio web que representa la identidad del negocio y facilita el acceso a su información.
 
